@@ -3,7 +3,7 @@
 | -------------------------- | ---------------------- | ------------- | -------------------------- |
 | Cl_HasData                 | bool                   | false         | if have data               |
 | Cl_HasNativeSupport        | bool                   | false         | if support native language |
-| Cl_ListNativeSupport       | List<GameLocalization> | List.Empty    | [details](https://github.com/Lacro59/playnite-checklocalizations-plugin/blob/master/Models/GameLocalization.cs)                           |
+| Cl_ListNativeSupport       | List GameLocalization  | List.Empty    | [details](https://github.com/Lacro59/playnite-checklocalizations-plugin/blob/master/Models/GameLocalization.cs)                           |
 
 
 # Code integration example with options "Custom theme integration"
