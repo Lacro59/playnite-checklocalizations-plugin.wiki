@@ -1,0 +1,77 @@
+# Differents resources disponible with DynamicResource
+| Name                       | Type                   | Default       | Description                |
+| -------------------------- | ---------------------- | ------------- | -------------------------- |
+| Cl_HasData                 | bool                   | false         | if have data               |
+| Cl_HasNativeSupport        | bool                   | false         | if support native language |
+| Cl_ListNativeSupport       | List<GameLocalization> | List.Empty    |                            |
+
+
+# Code integration example with options "Custom theme integration"
+
+## Show a element if there is data
+```
+<StackPanel Tag="{DynamicResource Cl_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+## Show a element if the plugin is actived
+```
+<StackPanel Tag="{DynamicResource Cl_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+## Show a element if there is data and the plugin is actived
+```
+<StackPanel Tag="{DynamicResource Cl_HasData}">
+    <StackPanel.Style>
+        <Style>
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="{x:Null}">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+## Show a button that open plugin view
+```
+<StackPanel Name="PART_hltbProgressBarWithTitle" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/vDkv2Fh.png)
+
+## Show a button advanced with list game localizations
+```
+<StackPanel Name="PART_hltbProgressBar" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/tUUgj1n.png)
+
+## Create a custom button what open plugin view
+```
+<Button Name="PART_ClCustomButton">your custom template here</Button>
+```
