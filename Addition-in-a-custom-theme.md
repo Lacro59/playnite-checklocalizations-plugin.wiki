@@ -61,15 +61,25 @@
 
 ## Show a button that open plugin view
 ```
-<StackPanel Name="PART_hltbProgressBarWithTitle" With="optional" Height="optional" />
+<StackPanel Name="PART_ClButtonWithJustIcon" With="optional" Height="optional" />
 ```
-![](https://i.imgur.com/vDkv2Fh.png)
+![](https://i.imgur.com/VzUMVQV.png)
+
+```
+<StackPanel Name="PART_ClButtonWithTitle" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/Mn1wOaL.png)
 
 ## Show a button advanced with list game localizations
 ```
-<StackPanel Name="PART_hltbProgressBar" With="optional" Height="optional" />
+<StackPanel Name="PART_ClButtonWithJustIconAndDetails" With="optional" Height="optional" />
 ```
-![](https://i.imgur.com/tUUgj1n.png)
+![](https://i.imgur.com/Um0hupN.png)
+
+```
+<StackPanel Name="PART_ClButtonWithTitleAndDetails" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/Io0gfde.png)
 
 ## Create a custom button what open plugin view
 ```
