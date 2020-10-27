@@ -1,1 +1,6 @@
-Welcome to the playnite-checklocalizations-plugin wiki!
+## General
+* [Database manipulations](https://github.com/Lacro59/playnite-checklocalizations-plugin/wiki/Database-manipulations)
+* [Tag with selected language](https://github.com/Lacro59/playnite-checklocalizations-plugin/wiki/Tag-with-selected-language)
+
+## Custom theme
+* [Addition in a custom theme](https://github.com/Lacro59/playnite-checklocalizations-plugin/wiki/Addition-in-a-custom-theme)
