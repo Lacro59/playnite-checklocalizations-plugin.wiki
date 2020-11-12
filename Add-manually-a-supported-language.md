@@ -1,0 +1,1 @@
+If necessary, it's possible to add manually a supported language
