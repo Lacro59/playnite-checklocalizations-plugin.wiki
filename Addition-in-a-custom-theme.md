@@ -93,3 +93,8 @@ In full screen application only the differents resources are available.
 ```
 <Button Name="PART_ClCustomButton">your custom template here</Button>
 ```
+## Show list languages available
+```
+<StackPanel Name="PART_ClListLanguages" With="optional" Height="optional" />
+```
+![](https://i.imgur.com/X2FcnXd.png)
