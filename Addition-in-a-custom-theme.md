@@ -5,7 +5,7 @@ In full screen application only the differents resources are available.
 | -------------------------- | ---------------------- | ------------- | -------------------------- |
 | Cl_HasData                 | bool                   | false         | if have data               |
 | Cl_HasNativeSupport        | bool                   | false         | if support native language |
-| Cl_ListNativeSupport       | List GameLocalization  | List.Empty    | [details](https://github.com/Lacro59/playnite-checklocalizations-plugin/blob/master/Models/GameLocalization.cs)                           |
+| Cl_ListNativeSupport       | List Localization      | List.Empty    | [details](https://github.com/Lacro59/playnite-checklocalizations-plugin/blob/674ac39820fdbc8c82357cc9e20ff05be6faa5ef/Models/Localization.cs#L19) |
 
 
 # Code integration example with options "Custom theme integration"
@@ -65,6 +65,31 @@ In full screen application only the differents resources are available.
 
     <here your custom code or a element predefined with extension>
 </StackPanel>
+```
+
+## Example to use Cl_ListNativeSupport       
+```
+<ListBox ItemsSource="{DynamicResource Cl_ListNativeSupport}">
+    <ListBox.ItemTemplate>
+        <DataTemplate>
+            <Grid Margin="0,2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                    <ColumnDefinition Width="auto" />
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" Text="{Binding DisplayName}" />
+                <Image Grid.Column="1" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding UiIcon}"/>
+                <Image Grid.Column="2" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding AudioIcon}"/>
+                <Image Grid.Column="3" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding SubIcon}"/>
+                <TextBlock Grid.Column="4"  Text="{Binding Notes}" />
+            </Grid>
+        </DataTemplate>
+    </ListBox.ItemTemplate>
+</ListBox>
 ```
 
 ## Show a button that open plugin view
