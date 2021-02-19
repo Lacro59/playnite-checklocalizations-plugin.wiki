@@ -20,14 +20,34 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 
 # Integration of plugin elements with [ContentControl](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#theme-integration)
 
-## Visibility according to the presence of the plugin
+## Visibility 
+
+### Visibility according to the presence of the plugin
 
 ```
 <StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}">
 </StackPanel>
 ```
 
-## Visibility according to the visibility of the control
+### Visibility depending on the presence of the plugin and the control visibility parameter
+
+```
+<StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}"
+            Tag="{PluginSettings Plugin=<SourceName>, Path=<CustomOption>}">
+    <StackPanel.Style>
+        <Style TargetType="{x:Type StackPanel}">
+            <Setter Property="Visibility" Value="Visible" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
+                    <Setter Property="Visibility" Value="Collapsed" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </StackPanel.Style>
+</StackPanel>
+```
+
+### Visibility according to the visibility of the control
 
 ```
 <StackPanel Visibility="{Binding ElementName=<SourceName>_<ElementName>, Path=Visibility}">
