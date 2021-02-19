@@ -60,12 +60,12 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ## Custom elements with plugin data
 
-### Button
+### Button (example)
 ```
 <Button Name="PART_CustomCheckLocButton">your custom template here</Button>
 ```
 
-### Custom list of supported languages
+### Custom list of supported languages (example)
 ```
 <ListBox ItemsSource="{PluginSettings Plugin=CheckLocalizations, Path=ListNativeSupport}">
     <ListBox.ItemTemplate>
