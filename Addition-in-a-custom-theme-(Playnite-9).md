@@ -3,14 +3,14 @@
 
 The _SourceName_ for the plugin is **CheckLocalizations**
 
-## Plugin settings
+### Plugin settings
 
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
 | EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.             | 
 | EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages. | 
 
-## Plugin data for game selected
+### Plugin data for game selected
 
 | CustomOption                   | Type                   | Default       | Description                                                 |
 | ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
@@ -29,7 +29,7 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 </StackPanel>
 ```
 
-### Visibility depending on the presence of the plugin and the control visibility parameter
+### Visibility depending on the presence of the plugin and the element visibility parameter
 
 ```
 <StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}"
@@ -47,9 +47,19 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 </StackPanel>
 ```
 
-### Visibility according to the visibility of the control
+### Visibility according to the visibility of the element
 
 ```
 <StackPanel Visibility="{Binding ElementName=<SourceName>_<ElementName>, Path=Visibility}">
 </StackPanel>
 ```
+
+## Plugin elements
+
+### Button supporting the different options in the plugin setting
+```
+<ContentControl x:Name="CheckLocalizations_CheckLocButton" 
+                With="optional" Height="optional" FontSize="optional"
+                VerticalAlignment="optional" HorizontalAlignment="optional" />
+```
+![](https://i.imgur.com/VzUMVQV.png)
