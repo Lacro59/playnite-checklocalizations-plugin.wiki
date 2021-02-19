@@ -56,10 +56,50 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 
 ## Plugin elements
 
-### Button supporting the different options in the plugin setting
+### Button (supporting the different options in the plugin setting)
 ```
 <ContentControl x:Name="CheckLocalizations_CheckLocButton" 
                 With="optional" Height="optional" FontSize="optional"
                 VerticalAlignment="optional" HorizontalAlignment="optional" />
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
+
+### List of supported languages ​​(supporting different plugin setting options)
+```
+<ContentControl x:Name="CheckLocalizations_CheckLocListLanguages" 
+                With="optional" Height="optional" 
+                VerticalAlignment="optional" HorizontalAlignment="optional" />
+```
+![](https://i.imgur.com/X2FcnXd.png)
+
+## Custom elements with plugin data
+
+### Button
+```
+<Button Name="PART_CustomCheckLocButton">your custom template here</Button>
+```
+
+### Custom list of supported languages
+```
+<ListBox ItemsSource="{PluginSettings Plugin=CheckLocalizations, Path=ListNativeSupport}">
+    <ListBox.ItemTemplate>
+        <DataTemplate>
+            <Grid Margin="0,2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="50" />
+                    <ColumnDefinition Width="50" />
+                    <ColumnDefinition Width="50" />
+                    <ColumnDefinition Width="2*" />
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" Text="{Binding DisplayName}" />
+                <Image Grid.Column="1" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding UiIcon}"/>
+                <Image Grid.Column="2" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding AudioIcon}"/>
+                <Image Grid.Column="3" HorizontalAlignment="Center" Height="24" VerticalAlignment="Center" Width="24" Source="{Binding SubIcon}"/>
+                <TextBlock Grid.Column="4" Text="{Binding Notes}" />
+            </Grid>
+        </DataTemplate>
+    </ListBox.ItemTemplate>
+</ListBox>
+```
