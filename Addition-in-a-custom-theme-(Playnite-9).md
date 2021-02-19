@@ -23,6 +23,13 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 ## Visibility according to the presence of the plugin
 
 ```
-<StackPanel Visibility="{PluginStatus Plugin=playnite-checklocalizations-plugin, Status=Installed}">
+<StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}">
+</StackPanel>
+```
+
+## Visibility according to the visibility of the control
+
+```
+<StackPanel Visibility="{Binding ElementName=<SourceName>_<ElementName>, Path=Visibility}">
 </StackPanel>
 ```
