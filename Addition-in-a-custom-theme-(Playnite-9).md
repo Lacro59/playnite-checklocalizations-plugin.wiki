@@ -29,23 +29,9 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 </StackPanel>
 ```
 
-### Visibility depending on the presence of the plugin and the element visibility parameter
+### Visibility depending the element visibility parameter in plugin settings
 
-```
-<StackPanel Visibility="{PluginStatus Plugin=<PluginId>, Status=Installed}"
-            Tag="{PluginSettings Plugin=<SourceName>, Path=<CustomOption>}">
-    <StackPanel.Style>
-        <Style TargetType="{x:Type StackPanel}">
-            <Setter Property="Visibility" Value="Visible" />
-            <Style.Triggers>
-                <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="False">
-                    <Setter Property="Visibility" Value="Collapsed" />
-                </DataTrigger>
-            </Style.Triggers>
-        </Style>
-    </StackPanel.Style>
-</StackPanel>
-```
+If the item is not enabled in the plugin settings, it is collapsed.
 
 ### Visibility according to the visibility of the element
 
