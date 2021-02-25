@@ -56,6 +56,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
                 With="optional" Height="optional" 
                 VerticalAlignment="optional" HorizontalAlignment="optional" />
 ```
+Default value `MinHeight="130"` & `MinWidth="150"`
 ![](https://i.imgur.com/X2FcnXd.png)
 
 ## Custom elements with plugin data
