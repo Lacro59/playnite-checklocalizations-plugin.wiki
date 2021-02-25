@@ -42,14 +42,14 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ## Plugin elements
 
-### ViewItem (supporting the different options in the plugin setting)
+### ViewItem (supporting the different options in the plugin settings)
 ```
 <ContentControl x:Name="CheckLocalizations_CheckLocViewItem" 
                 With="optional" Height="optional" FontSize="optional"
                 VerticalAlignment="optional" HorizontalAlignment="optional" />
 ```
 
-### Button (supporting the different options in the plugin setting)
+### Button (supporting the different options in the plugin settings)
 ```
 <ContentControl x:Name="CheckLocalizations_CheckLocButton" 
                 With="optional" Height="optional" FontSize="optional"
@@ -57,7 +57,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
 
-### List of supported languages ​​(supporting different plugin setting options)
+### List of supported languages (supporting the different options in the plugin settings)
 ```
 <ContentControl x:Name="CheckLocalizations_CheckLocListLanguages" 
                 With="optional" Height="optional" 
