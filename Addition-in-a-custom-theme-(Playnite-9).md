@@ -44,26 +44,20 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### ViewItem (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocViewItem" 
-                With="optional" Height="optional" FontSize="optional"
-                VerticalAlignment="optional" HorizontalAlignment="optional" />
+<ContentControl x:Name="CheckLocalizations_CheckLocViewItem" FontSize="Optional" />
 ```
 
 ### Button (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocButton" 
-                With="optional" Height="optional" FontSize="optional"
-                VerticalAlignment="optional" HorizontalAlignment="optional" />
+<ContentControl x:Name="CheckLocalizations_CheckLocButton" FontSize="optional" />
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
 
 ### List of supported languages (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocListLanguages" 
-                With="optional" Height="optional" 
-                VerticalAlignment="optional" HorizontalAlignment="optional" />
+<ContentControl x:Name="CheckLocalizations_CheckLocListLanguages" />
 ```
-Default value `MinHeight="130"` & `MinWidth="150"`
+Height is managed in plugin settings but you can defined a `MinHeight` and `MaxHeight`.
 ![](https://i.imgur.com/X2FcnXd.png)
 
 ## Custom elements with plugin data
