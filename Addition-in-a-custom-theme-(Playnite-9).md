@@ -1,4 +1,3 @@
-
 # Differents resources disponible with _[PluginSettings](https://playnite.link/docs/playnite9/tutorials/extensions/customUiIntegration.html#plugin-settings)_
 
 The _SourceName_ for the plugin is **CheckLocalizations**
