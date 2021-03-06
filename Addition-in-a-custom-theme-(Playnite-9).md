@@ -43,7 +43,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### ViewItem (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocViewItem" FontSize="Optional" />
+<ContentControl x:Name="CheckLocalizations_CheckLocViewItem" FontSize="Optional" Foreground="Optional" />
 ```
 
 ### Button (supporting the different options in the plugin settings)
