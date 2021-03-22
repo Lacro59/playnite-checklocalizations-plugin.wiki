@@ -51,7 +51,7 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### Button (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocButton" FontSize="optional" />
+<ContentControl x:Name="CheckLocalizations_PluginButton" FontSize="optional" />
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
 
