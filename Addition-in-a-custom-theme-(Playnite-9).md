@@ -47,12 +47,12 @@ If the item is not enabled in the plugin settings, it is collapsed.
 
 ### ViewItem (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_CheckLocViewItem" FontSize="Optional" Foreground="Optional" />
+<ContentControl x:Name="CheckLocalizations_PluginViewItem" />
 ```
 
 ### Button (supporting the different options in the plugin settings)
 ```
-<ContentControl x:Name="CheckLocalizations_PluginButton" FontSize="optional" />
+<ContentControl x:Name="CheckLocalizations_PluginButton" />
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
 
@@ -67,7 +67,9 @@ Height is managed in plugin settings but you can defined a `MinHeight` and `MaxH
 
 ### Button (example)
 ```
-<Button Name="PART_CustomCheckLocButton">your custom template here</Button>
+<Button Name="PART_CustomCheckLocButton">
+    <ContentControl x:Name="CheckLocalizations_PluginViewItem" />
+</Button>
 ```
 
 ### Custom list of supported languages (example)
