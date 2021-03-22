@@ -67,7 +67,9 @@ Height is managed in plugin settings but you can defined a `MinHeight` and `MaxH
 
 ### Button (example)
 ```
-<Button Name="PART_CustomCheckLocButton">your custom template here</Button>
+<Button Name="PART_CustomCheckLocButton">
+    <ContentControl x:Name="CheckLocalizations_PluginViewItem" />
+</Button>
 ```
 
 ### Custom list of supported languages (example)
