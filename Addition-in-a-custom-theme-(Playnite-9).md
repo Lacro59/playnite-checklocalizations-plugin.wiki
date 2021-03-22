@@ -6,11 +6,12 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 
 ### Plugin settings
 
-| CustomOption                   | Type                   | Default       | Description                                                 |
-| ------------------------------ | ---------------------- | ------------- | ----------------------------------------------------------- |
-| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.             | 
-| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.      | 
-| EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages. | 
+| CustomOption                   | Type                   | Default       | Description                                                   |
+| ------------------------------ | ---------------------- | ------------- | ------------------------------------------------------------- |
+| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.               | 
+| EnableIntegrationButtonDetails | bool                   | false         | Parameters to display or not more infos in the plugin button. | 
+| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.        | 
+| EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages.   | 
 
 ### Plugin data for game selected
 
