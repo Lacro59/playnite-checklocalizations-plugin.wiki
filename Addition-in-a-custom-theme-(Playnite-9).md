@@ -6,12 +6,13 @@ The _SourceName_ for the plugin is **CheckLocalizations**
 
 ### Plugin settings
 
-| CustomOption                   | Type                   | Default       | Description                                                   |
-| ------------------------------ | ---------------------- | ------------- | ------------------------------------------------------------- |
-| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.               | 
-| EnableIntegrationButtonDetails | bool                   | false         | Parameters to display or not more infos in the plugin button. | 
-| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.        | 
-| EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages.   | 
+| CustomOption                   | Type                   | Default       | Description                                                      |
+| ------------------------------ | ---------------------- | ------------- | ---------------------------------------------------------------- |
+| EnableIntegrationButton        | bool                   | false         | Parameters to display or not the plugin button.                  | 
+| EnableIntegrationButtonDetails | bool                   | false         | Parameters to display or not more infos in the plugin button.    | 
+| EnableIntegrationViewItem      | bool                   | false         | Parameters to display or not a simple item games list.           | 
+| EnableIntegrationListLanguages | bool                   | false         | Settings to display or not the list of supported languages.      | 
+| EnableIntegrationFlags         | bool                   | false         | Settings to display or not the list of available language flags. | 
 
 ### Plugin data for game selected
 
@@ -55,6 +56,12 @@ If the item is not enabled in the plugin settings, it is collapsed.
 <ContentControl x:Name="CheckLocalizations_PluginButton" />
 ```
 ![](https://i.imgur.com/VzUMVQV.png)
+
+### List of available language flags (supporting the different options in the plugin settings)
+```
+<ContentControl x:Name="CheckLocalizations_PluginFlags" />
+```
+![](https://i.imgur.com/B6Z6Kii.png)
 
 ### List of supported languages (supporting the different options in the plugin settings)
 ```
